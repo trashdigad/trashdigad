@@ -9,7 +9,7 @@ I'm doing my apprenticeship as an **Informatiker EFZ Plattformentwicklung**
 - I keep **4 Phelsuma klemmeri** day geckos 🦎
 - i have 4 terrariums in my room
 - I love **video games** and run a custom water-cooled PC **![Static Badge](https://img.shields.io/badge/corsair-%23231F20?logo=corsair&logoColor=white)**
-- I have a P1S ![Static Badge](https://img.shields.io/badge/bambulab-%2300AE42?logo=bambulab&logoColor=white)
+- I have a P3C ![Static Badge](https://img.shields.io/badge/bambulab-%2300AE42?logo=bambulab&logoColor=white)
 - Certified **AZ-900**
 - Running a small homelab with ![Static Badge](https://img.shields.io/badge/Proxmox-gray?logo=proxmox) ![Static Badge](https://img.shields.io/badge/Docker-%232496ED?logo=docker&logoColor=white)
  ![Static Badge](https://img.shields.io/badge/Home%20Assistant-%2318BCF2?logo=homeassistant&logoColor=white)
